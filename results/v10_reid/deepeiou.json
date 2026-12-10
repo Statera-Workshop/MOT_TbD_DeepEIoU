@@ -1,0 +1,103 @@
+{
+ "tracker": "deepeiou",
+ "run": "kittimots_v10_reid",
+ "source": "kittimots",
+ "split": "val",
+ "detections": {
+  "version": "v10",
+  "weights": "runs/image_v10/checkpoints/image_v10_kittimots_e030.pth",
+  "source": "kittimots",
+  "split": "val",
+  "input": "1216x384",
+  "conf": 0.05,
+  "classes": [
+   "car",
+   "pedestrian"
+  ],
+  "epoch": 30,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.5.1+cu124",
+  "det_ms_median": 7.830557005945593,
+  "det_ms_p95": 8.049490992561914,
+  "params_M": 2.707804,
+  "reid_weights": "/home/minsoogo/Physical_AI/projects/dev3_mot_det_wide/runs/reid/reid_r18_kittimots.pth",
+  "reid_min_score": 0.1,
+  "reid_ms_median": 2.7529489994049072,
+  "reid_ms_p95": 4.365263938903809,
+  "reid_val": {
+   "car": {
+    "rank1": 0.946,
+    "mAP": 0.6400399259113395,
+    "queries": 500
+   },
+   "pedestrian": {
+    "rank1": 0.9644670050761421,
+    "mAP": 0.7508108430471819,
+    "queries": 197
+   },
+   "all": {
+    "rank1": 0.9483500717360115,
+    "mAP": 0.6632532977495614,
+    "queries": 697
+   }
+  }
+ },
+ "tracker_ms": {
+  "median": 0.25213498156517744,
+  "p95": 0.5102169816382229,
+  "frames": 2981
+ },
+ "detector_ms": {
+  "median": 7.830556869506836,
+  "p95": 8.049490928649902
+ },
+ "reid_ms": {
+  "median": 2.7529489994049072,
+  "p95": 4.365263938903809
+ },
+ "score_thr": null,
+ "causal_check": "OK",
+ "per_class": {
+  "car": {
+   "HOTA": 0.6002571041142135,
+   "DetA": 0.5449392111468139,
+   "AssA": 0.6625812775112689,
+   "LocA": 0.8954442494752328,
+   "MOTA": 0.6064267032008968,
+   "MOTP": 0.8811676876891065,
+   "IDF1": 0.713654373666565,
+   "IDSW": 80,
+   "Frag": 45,
+   "GT_IDs": null,
+   "CLR_TP": 5022,
+   "CLR_FN": 3007,
+   "CLR_FP": 73
+  },
+  "pedestrian": {
+   "HOTA": 0.26928747998837593,
+   "DetA": 0.24531278007047294,
+   "AssA": 0.2969577996178921,
+   "LocA": 0.8100196341619083,
+   "MOTA": 0.29817747236331044,
+   "MOTP": 0.7850732660207759,
+   "IDF1": 0.33505501908825513,
+   "IDSW": 46,
+   "Frag": 89,
+   "GT_IDs": null,
+   "CLR_TP": 1075,
+   "CLR_FN": 2272,
+   "CLR_FP": 31
+  }
+ },
+ "mean": {
+  "HOTA": 0.43477229205129475,
+  "DetA": 0.3951259956086434,
+  "AssA": 0.4797695385645805,
+  "LocA": 0.8527319418185706,
+  "MOTA": 0.45230208778210357,
+  "MOTP": 0.8331204768549412,
+  "IDF1": 0.5243546963774101,
+  "IDSW": 126,
+  "Frag": 134
+ }
+}
